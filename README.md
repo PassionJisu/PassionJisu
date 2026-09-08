@@ -41,9 +41,10 @@
 
 | Repository | Description |
 | :--- | :--- |
-| [**Foodridge**](https://github.com/PassionJisu/Foodridege) | Flutter 기반으로 개발한 앱 프로젝트입니다. |
-| [**Bluffing**](https://github.com/PassionJisu/Bluffing_GoormthonHackathon_Project_2025) | 2025 구름톤 해커톤 참여 프로젝트입니다. |
-| [**WiFinder**](https://github.com/PassionJisu/wi_finder) | Loki, Prometheus, Grafana 등을 활용해 교내 Wi-Fi 로그를 분석하고 AP 에러를 탐지하는 캡스톤 디자인 프로젝트입니다. |
+| [**Foodridge**](https://github.com/PassionJisu/Foodridege) | 2026년 지역사회 문제해결 - 앱 프로젝트 |
+| [**Bluffing**](https://github.com/PassionJisu/Bluffing_GoormthonHackathon_Project_2025) | 2025 구름톤 해커톤 참여 프로젝트 |
+| [**WiFinder**](https://github.com/PassionJisu/wi_finder) | Loki, Prometheus, Grafana 등을 활용해 교내 Wi-Fi 로그를 분석하고 AP 에러를 탐지하는 캡스톤 디자인 프로젝트 |
+| [**TradadaGo**](https://github.com/PassionJisu/TradadaGo) | 지역시장을 살리기 위한 앱 프로젝트 |
 
 ---
 
