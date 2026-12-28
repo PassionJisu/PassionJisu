@@ -33,7 +33,7 @@
 - 🎓 **전남대학교 소프트웨어공학과** 졸업 예정 (B.S. in Software Engineering)
 - 🤖 **AI-Native Development:** Cursor AI, Kiro 및 다양한 멀티 LLM(Claude, Gemini, ChatGPT, Grok)을 개발·기획 파이프라인에 통합해 프로토타이핑과 문제 해결 속도를 극대화합니다.
 - 🧩 **Product Planning & Frontend:** 서비스 기획(PM), UI/UX 프로토타이핑(Figma)부터 프론트엔드 웹앱, IoT(ESP32) 연동 인터페이스, Unity 게임 개발까지 폭넓은 구현 경험을 보유하고 있습니다.
-- 🌍 **Global Communication:** TOEIC 920점의 영어 소통 역량과 다국적 협업·글로벌 프로그램 경험을 바탕으로 개발자와 비개발자, 국내외 파트너 사이의 간극을 잇는 커뮤니케이션에 강점이 있습니다.
+- 🌍 **Global Communication:** TOEIC 950점의 영어 소통 역량과 다국적 협업·글로벌 프로그램 경험을 바탕으로 개발자와 비개발자, 국내외 파트너 사이의 간극을 잇는 커뮤니케이션에 강점이 있습니다.
 
 ---
 
