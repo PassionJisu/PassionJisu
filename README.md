@@ -22,7 +22,7 @@
 
 ## 👋 About Me
 
-> **"문제를 구조화하고, AI-Native 워크플로우로 아이디어를 빠르게 제품으로 검증하는 빌더입니다."**
+> **문제를 구조화하고, AI-Native 워크플로우로 아이디어를 빠르게 제품으로 검증하는 빌더입니다.**
 
 - 🎓 **전남대학교 소프트웨어공학과** 졸업 예정 (B.S. in Software Engineering)
 - 🤖 **AI-Native Development:** Cursor AI, Kiro 및 다양한 멀티 LLM(Claude, Gemini, ChatGPT, Grok)을 개발·기획 파이프라인에 통합해 프로토타이핑과 문제 해결 속도를 극대화합니다.
