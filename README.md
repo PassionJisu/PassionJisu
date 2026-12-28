@@ -18,7 +18,7 @@
   <a href="https://velog.io/@passionjisu/posts">
     <img src="https://img.shields.io/badge/Velog-Tech_Blog-20C997?style=flat-square&logo=velog&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/English-TOEIC_920-0284C7?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/English-TOEIC_950-0284C7?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/Location-South_Korea_%E2%86%92_Global-334155?style=flat-square&logoColor=white" />
 </p>
 
