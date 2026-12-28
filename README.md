@@ -1,23 +1,17 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=180&section=header&text=PassionJisu&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=AI-Native%20Builder%20%7C%20PM%20%26%20Frontend%20%7C%20Software%20Engineering&descSize=16&descAlignY=62&animation=fadeIn" width="100%" />
+<!-- Header Banner (단색/안정화 버전) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=180&section=header&text=PassionJisu&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=AI-Native%20Builder%20|%20PM%20and%20Frontend%20|%20Software%20Engineering&descSize=15&descAlignY=62" width="100%" alt="Header Banner" />
 
-<!-- Typing Subtitle -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Bridging+Product+Planning%2C+AI+Workflows+%26+Engineering;Software+Engineering+%40+Chonnam+National+University;Building+Web%2C+IoT+%26+Unity+Games+with+AI-Native+Tools" alt="Typing SVG" />
-</a>
+<!-- Typing Subtitle (슬래시 보완 및 특수문자 단순화) -->
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Bridging+Product+Planning+and+AI+Engineering;Software+Engineering+@+Chonnam+National+University;Building+Web,+IoT+and+Unity+Games+with+AI+Tools" alt="Typing SVG" /></a>
 
 <br/>
 
-<!-- Quick Contact & Identity Badges -->
+<!-- Quick Contact & Identity Badges (파란 밑줄 제거) -->
 <p align="center">
-  <a href="mailto:hanjisu1016@naver.com">
-    <img src="https://img.shields.io/badge/Email-hanjisu1016%40naver.com-1E293B?style=flat-square&logo=gmail&logoColor=38BDF8" />
-  </a>
-  <a href="https://velog.io/@passionjisu/posts">
-    <img src="https://img.shields.io/badge/Velog-Tech_Blog-20C997?style=flat-square&logo=velog&logoColor=white" />
-  </a>
+  <a href="mailto:hanjisu1016@naver.com"><img src="https://img.shields.io/badge/Email-hanjisu1016%40naver.com-1E293B?style=flat-square&logo=gmail&logoColor=38BDF8" /></a>
+  <a href="https://velog.io/@passionjisu/posts"><img src="https://img.shields.io/badge/Velog-Tech_Blog-20C997?style=flat-square&logo=velog&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/English-TOEIC_950-0284C7?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/Location-South_Korea_%E2%86%92_Global-334155?style=flat-square&logoColor=white" />
 </p>
